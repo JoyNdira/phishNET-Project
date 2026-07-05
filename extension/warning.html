@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PhishNet Warning</title>
+    <link rel="stylesheet" href="warning.css">
+</head>
+<body>
+    <div class="container">
+        <div class="warning-icon">WARNING</div>
+        <h1>PHISHING DETECTED</h1>
+        <div class="message">This link may be a phishing attempt.</div>
+        <div class="url-box" id="warningUrl">Loading...</div>
+        <div class="message" style="font-size: 12px; opacity: 0.9;">
+            Do not enter any personal information on this page.
+        </div>
+        <div class="buttons">
+            <button class="btn btn-danger" id="goBackBtn">Go Back (Recommended)</button>
+            <button class="btn btn-secondary" id="proceedBtn">Proceed Anyway</button>
+        </div>
+        <div class="footer">PhishNet v1.0 - Local Detection</div>
+    </div>
+    <script src="warning.js"></script>
+</body>
+</html>
